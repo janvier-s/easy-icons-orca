@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g transform="translate(1.2 1.2) scale(.9)">
+  <path fill="#357cf5" d="M1.500 17.500Q1.500 13 3.800 10.500C1.800 7 3.500 2.500 8 2.500Q11 2.500 12.300 5.500Q13.500 3.500 16.500 3.500C20.500 3.500 22.500 7.500 20.500 10.800Q22.500 13.500 22.500 17.500Q22 22 17 22H7Q2 22 1.500 17.500Z"/>
+  <circle fill="#ffffff" cx="7.800" cy="8" r="3.700"/>
+  <circle fill="#ffffff" cx="16.400" cy="8.500" r="3.100"/>
+  <circle fill="#0f1a3a" cx="8.800" cy="7.300" r="2"/>
+  <circle fill="#0f1a3a" cx="17.1" cy="7.9" r="1.700"/>
+  <path fill="none" stroke="#0f1a3a" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" d="M8.500 15.500Q12 18.800 15.500 15.500"/>
+  </g>
+</svg>

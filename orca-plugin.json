@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "easy-icons",
+  "name": "Easy Icons",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "280 crisp vector file and folder icons for code, research, diagrams, and AI tooling. Includes two themes: Easy Icons for everyday projects and Easy Icons Extra for 373 file extensions.",
+  "author": {
+    "name": "Janvier",
+    "url": "https://github.com/janvier-s"
+  },
+  "repository": "https://github.com/janvier-s/easy-icons-orca",
+  "homepage": "https://github.com/janvier-s/easy-icons-orca#readme",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Easy Icons for Orca showing 280 vector file and folder icons in dark and light explorer sidebars for both Easy Icons and Easy Icons Extra."
+  },
+  "screenshots": [
+    {
+      "path": "images/screenshot-dark.png",
+      "alt": "Easy Icons on a dark Orca theme showing a workspace file tree and icon highlights for languages, AI tools, research formats, diagrams, and project folders.",
+      "caption": "Dark mode explorer and curated highlights at 16px and 32px",
+      "theme": "dark"
+    },
+    {
+      "path": "images/screenshot-light.png",
+      "alt": "Easy Icons on a light Orca theme showing crisp contrast across file trees, project folders, and 16px legibility checks.",
+      "caption": "Light mode explorer with balanced contrast on bright surfaces",
+      "theme": "light"
+    },
+    {
+      "path": "images/screenshot-variants.png",
+      "alt": "Side-by-side comparison of Easy Icons (318 extensions, 149 exact filenames) and Easy Icons Extra (373 extensions, 94 key filenames).",
+      "caption": "Two included themes: Easy Icons for everyday projects and Easy Icons Extra for all 373 extensions"
+    },
+    {
+      "path": "images/screenshot-catalog.png",
+      "alt": "Complete visual catalog displaying all 280 standalone Easy Icons on dark and light backgrounds.",
+      "caption": "All 280 standalone vector icons across dark and light surfaces"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "easy",
+        "title": "Easy Icons",
+        "path": "theme.json"
+      },
+      {
+        "id": "extensions",
+        "title": "Easy Icons Extra",
+        "path": "extensions.json"
+      }
+    ]
+  },
+  "capabilities": []
+}

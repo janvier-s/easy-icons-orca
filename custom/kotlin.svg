@@ -1,0 +1,7 @@
+<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(12 12) scale(0.75) translate(-12 -12)">
+    <path fill="#9651c4" d="M24 24H0V0h24L12 12Z"/>
+    <path fill="#e05692" d="M0 0h24L12 12Z"/>
+    <path fill="#7650d1" d="M0 0l12 12L0 24Z"/>
+  </g>
+</svg>
