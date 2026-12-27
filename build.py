@@ -1,4 +1,4 @@
-"""Build both themes from local SVGs and mappings with python3 -I build.py."""
+"""Build Easy Icons here and Easy Icons Extra in the sibling repo: python3 -I build.py."""
 import json
 from pathlib import Path
 import shutil
@@ -33,13 +33,15 @@ extended["fileExtensions"] = {
     k: v for k, v in theme["fileExtensions"].items()
     if k not in variants["removedFromExtended"]["fileExtensions"]
 }
-for filename, content in [("theme.json", regular), ("extensions.json", extended)]:
+sibling = out.parent / "53.06-easy-icons-extra-orca"
+for root, content in [(out, regular), (sibling, extended)]:
     total = sum(len(m) for m in content.values() if isinstance(m, dict))
     if total > 512:
-        raise ValueError(f"{filename} exceeds Orca's mapping limit ({total}/512)")
-    (out / filename).write_text(json.dumps(content, indent=1) + "\n")
-    print(filename, total, "mappings")
-(out / "icons").mkdir(exist_ok=True)
-for path in sorted(used):
-    shutil.copyfile(custom / Path(path).name, out / path)
-print(len(used), "icons")
+        raise ValueError(f"{root.name} exceeds Orca's mapping limit ({total}/512)")
+    (root / "theme.json").write_text(json.dumps(content, indent=1) + "\n")
+    shutil.rmtree(root / "icons", ignore_errors=True)
+    (root / "icons").mkdir()
+    paths = {p for m in content.values() if isinstance(m, dict) for p in m.values()}
+    for path in sorted(paths):
+        shutil.copyfile(custom / Path(path).name, root / path)
+    print(root.name, total, "mappings,", len(paths), "icons")

@@ -4,16 +4,7 @@
 
 ![Easy Icons for Orca](images/cover.png)
 
-## Two Themes Included
-
-Orca caps each icon theme at 512 mappings. This plugin ships **two complete themes** sharing all 288 standalone SVG icons so you can switch anytime in **Settings -> Appearance -> Icon Theme**:
-
-| Theme | Focus | Extensions | Exact Filenames | Folders (Closed + Open) |
-|---|---|---:|---:|---:|
-| **Easy Icons** | Everyday development, project configs, and AI agent files | 307 | 152 | 50 |
-| **Easy Icons Extra** | Extended language and file-format coverage | 361 | 98 | 50 |
-
-![Easy Icons vs Easy Icons Extra](images/screenshot-variants.png)
+For wider file type coverage, see [Easy Icons Extra](https://github.com/janvier-s/easy-icons-extra-orca).
 
 ## Highlights
 
@@ -45,11 +36,11 @@ Search for **Easy Icons** in **Settings -> Plugins**, or install via the Orca CL
 orca plugin install janvier-s/easy-icons-orca
 ```
 
-Then select **Easy Icons** or **Easy Icons Extra** in **Settings -> Appearance -> Icon Theme**.
+Then select **Easy Icons** in **Settings -> Appearance -> Icon Theme**.
 
 ## Rebuilding from Source
 
-All 288 source SVGs and mappings live in `custom/`. Rebuild `icons/`, `theme.json`, and `extensions.json` with:
+All 288 source SVGs and mappings live in `custom/`. Rebuild `icons/`, and `theme.json` with:
 
 ```sh
 python3 -I build.py

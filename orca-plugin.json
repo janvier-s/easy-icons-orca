@@ -3,9 +3,9 @@
   "manifestVersion": 2,
   "id": "easy-icons",
   "name": "Easy Icons",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "execution": "data",
-  "description": "288 crisp vector file and folder icons for code, research, diagrams, and AI tooling. Includes two themes: Easy Icons for everyday projects and Easy Icons Extra for 361 file extensions.",
+  "description": "Crisp, colorful file and folder icons for everyday projects and AI coding files.",
   "author": {
     "name": "Janvier",
     "url": "https://github.com/janvier-s"
@@ -16,30 +16,25 @@
   "icon": "images/icon.png",
   "cover": {
     "path": "images/cover.png",
-    "alt": "Easy Icons for Orca showing 288 vector file and folder icons in dark and light explorer sidebars for both Easy Icons and Easy Icons Extra."
+    "alt": "Eight large Easy Icons: Markdown, Python, Rust, TypeScript, AGENTS.md, CLAUDE.md, .gitignore and shell scripts."
   },
   "screenshots": [
     {
       "path": "images/screenshot-dark.png",
-      "alt": "Easy Icons on a dark Orca theme showing a workspace file tree and icon highlights for languages, AI tools, research formats, diagrams, and project folders.",
-      "caption": "Dark mode explorer and curated highlights at 16px and 32px",
+      "alt": "Common file and folder icons on a dark theme.",
+      "caption": "Everyday files, folders and AI agent files",
       "theme": "dark"
     },
     {
       "path": "images/screenshot-light.png",
-      "alt": "Easy Icons on a light Orca theme showing crisp contrast across file trees, project folders, and 16px legibility checks.",
-      "caption": "Light mode explorer with balanced contrast on bright surfaces",
+      "alt": "Common file and folder icons on a light theme.",
+      "caption": "The same on a light theme",
       "theme": "light"
     },
     {
-      "path": "images/screenshot-variants.png",
-      "alt": "Side-by-side comparison of Easy Icons (307 extensions, 152 exact filenames) and Easy Icons Extra (361 extensions, 98 key filenames).",
-      "caption": "Two included themes: Easy Icons for everyday projects and Easy Icons Extra for 361 extensions"
-    },
-    {
       "path": "images/screenshot-catalog.png",
-      "alt": "Complete visual catalog displaying all 288 standalone Easy Icons on dark and light backgrounds.",
-      "caption": "All 288 standalone vector icons across dark and light surfaces"
+      "alt": "Every Easy Icons icon, common ones first.",
+      "caption": "Full catalog, common icons first"
     }
   ],
   "engines": {
@@ -51,11 +46,6 @@
         "id": "easy",
         "title": "Easy Icons",
         "path": "theme.json"
-      },
-      {
-        "id": "extensions",
-        "title": "Easy Icons Extra",
-        "path": "extensions.json"
       }
     ]
   },
