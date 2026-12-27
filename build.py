@@ -29,6 +29,10 @@ keep = set(variants["sharedFileNames"]) | set(extra["fileNames"])
 extended["fileNames"] = {k: v for k, v in theme["fileNames"].items() if k in keep}
 if {p for m in regular.values() if isinstance(m, dict) for p in m.values()} != used:
     raise ValueError("Default theme must include every icon")
+extended["fileExtensions"] = {
+    k: v for k, v in theme["fileExtensions"].items()
+    if k not in variants["removedFromExtended"]["fileExtensions"]
+}
 for filename, content in [("theme.json", regular), ("extensions.json", extended)]:
     total = sum(len(m) for m in content.values() if isinstance(m, dict))
     if total > 512:

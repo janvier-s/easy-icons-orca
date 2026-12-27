@@ -1,17 +1,17 @@
 # Easy Icons for Orca
 
-280 crisp, colorful vector file and folder icons for [Orca](https://www.onorca.dev), tuned for sharp legibility at 16px on both dark and light themes.
+288 crisp, colorful vector file and folder icons for [Orca](https://www.onorca.dev), tuned for sharp legibility at 16px on both dark and light themes.
 
 ![Easy Icons for Orca](images/cover.png)
 
 ## Two Themes Included
 
-Orca caps each icon theme at 512 mappings. This plugin ships **two complete themes** sharing all 280 standalone SVG icons so you can switch anytime in **Settings -> Appearance -> Icon Theme**:
+Orca caps each icon theme at 512 mappings. This plugin ships **two complete themes** sharing all 288 standalone SVG icons so you can switch anytime in **Settings -> Appearance -> Icon Theme**:
 
 | Theme | Focus | Extensions | Exact Filenames | Folders (Closed + Open) |
 |---|---|---:|---:|---:|
-| **Easy Icons** | Everyday development, project configs, and AI agent files | 318 | 149 | 42 |
-| **Easy Icons Extra** | Extended language and file-format coverage | 373 | 94 | 42 |
+| **Easy Icons** | Everyday development, project configs, and AI agent files | 307 | 152 | 50 |
+| **Easy Icons Extra** | Extended language and file-format coverage | 361 | 98 | 50 |
 
 ![Easy Icons vs Easy Icons Extra](images/screenshot-variants.png)
 
@@ -33,7 +33,7 @@ Orca caps each icon theme at 512 mappings. This plugin ships **two complete them
 
 ## Complete Icon Catalog
 
-![Complete catalog of all 280 icons](images/screenshot-catalog.png)
+![Complete catalog of all 288 icons](images/screenshot-catalog.png)
 
 ## Installation
 
@@ -49,7 +49,7 @@ Then select **Easy Icons** or **Easy Icons Extra** in **Settings -> Appearance -
 
 ## Rebuilding from Source
 
-All 280 source SVGs and mappings live in `custom/`. Rebuild `icons/`, `theme.json`, and `extensions.json` with:
+All 288 source SVGs and mappings live in `custom/`. Rebuild `icons/`, `theme.json`, and `extensions.json` with:
 
 ```sh
 python3 -I build.py
@@ -58,4 +58,4 @@ orca plugin validate .
 
 ## License and Attribution
 
-Released under the [MIT License](LICENSE). All 280 icons are standalone original artwork or adapted from openly licensed sets (Simple Icons CC0, Material Icon Theme MIT, vscode-icons MIT, and Roc UPL 1.0). Full per-icon credits and license texts are in [custom/SOURCES.md](custom/SOURCES.md).
+Released under the [MIT License](LICENSE). All 288 icons are standalone original artwork or adapted from openly licensed sets (Simple Icons CC0, Material Icon Theme MIT, Devicon MIT, Lucide ISC, vscode-icons MIT, and Roc UPL 1.0). Full per-icon credits and license texts are in [custom/SOURCES.md](custom/SOURCES.md).

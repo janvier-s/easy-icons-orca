@@ -95,7 +95,7 @@ Idris, PureScript, Solidity, OpenAPI, Oxc, PostCSS, ONNX, BPMN, Makefile, Biblio
 
 ## 1.0.1 artwork
 
-Java and SQL (MySQL dolphin) use [Devicon](https://github.com/devicons/devicon) (MIT license).
+Java, SQL (MySQL dolphin), CoffeeScript, R, Jupyter and the full-colour logos for bazel, cpp, csharp, css, firebase, fsharp, gitpod, gleam, html, lua, nim, nodejs, nodemon, npm, ocaml, odin, perl, php, powershell, rollup, ruby, scala, svelte, swagger, swift, vala, vb, visualstudio, vite, vitest, vlang use [Devicon](https://github.com/devicons/devicon) (MIT license). This replaces any earlier source listed above for these icons. Pug uses Material Icon Theme (MIT).
 
 The MIT License (MIT)
 Copyright (c) 2015 konpa
@@ -138,3 +138,5 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 OpenSees is traced from the official OpenSees documentation wave logo (https://opensees.github.io/OpenSeesDocumentation/_static/OpenSeesLogo.png). Folder silhouettes, generic file, data, font, exe, zip, batch, XML/XSL/YML, JSON, Markdown and SVG use original 24-unit vector artwork.
+
+The `.codex` folder badge uses the OpenAI mark from Simple Icons 11.0.0 (CC0). The `.claude`, `.cursor` and `.gemini` folder badges reuse the marks already credited above.

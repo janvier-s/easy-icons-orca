@@ -55,7 +55,18 @@
    "vcxproj",
    "vmdk",
    "xib",
-   "zshrc"
+   "zshrc",
+   "hh",
+   "hxx",
+   "f03",
+   "f95",
+   "es6",
+   "cljc",
+   "aiff",
+   "pcm",
+   "perl",
+   "xhtml",
+   "sqlite3"
   ],
   "fileNames": [
    ".commitlintrc",
@@ -154,6 +165,26 @@
   "tsconfig.json",
   "uv.lock",
   "vite.config.ts",
-  "yarn.lock"
- ]
+  "yarn.lock",
+  "skills.md",
+  ".env",
+  "llms.txt",
+  ".env.local"
+ ],
+ "removedFromExtended": {
+  "fileExtensions": [
+   "a64",
+   "tcc",
+   "tpp",
+   "ipp",
+   "inl",
+   "lidr",
+   "ott",
+   "ots",
+   "otp",
+   "qcow2",
+   "egg",
+   "rpttemplate"
+  ]
+ }
 }

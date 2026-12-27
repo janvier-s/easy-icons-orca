@@ -557,7 +557,10 @@
   "vitest.config.ts": "vitest",
   "webpack.config.js": "webpack",
   "wrangler.toml": "wrangler",
-  "yarn.lock": "lock"
+  "yarn.lock": "lock",
+  "skills.md": "skill",
+  ".env": "ini",
+  "llms.txt": "agent"
  },
  "folderNames": {
   ".github": "github",
@@ -580,7 +583,11 @@
   "src": "src",
   "test": "tests",
   "tests": "tests",
-  "utils": "utils"
+  "utils": "utils",
+  ".claude": "claude",
+  ".cursor": "cursor",
+  ".gemini": "gemini",
+  ".codex": "codex"
  },
  "icons": {
   "file": "generic",
